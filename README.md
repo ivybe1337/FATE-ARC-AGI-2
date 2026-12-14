@@ -175,3 +175,7 @@ Everything I wrote here, code, text, method and figures, is licensed under [Crea
 The NVARC pipeline cells in the notebook and `sorokin/pip-install-unsloth-flash-patch` belong to their authors and stay under their terms.
 
 <p align="center"><sub>Joshua Matthew Carter · iVybe</sub></p>
+
+## Historical research evidence
+
+[ARC evidence, historical report extracts, and provenance](reports/survival-mechanics-archive/README.md). These are archived records from the original Survival Mechanics site.

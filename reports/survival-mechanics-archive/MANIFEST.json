@@ -1,0 +1,69 @@
+{
+  "source_repository": "ivybe1337/Survival-Mechanics",
+  "source_commit": "e2732395d76d608cc9f253248c1d7aef9459dd5a",
+  "files": [
+    {
+      "original": "docs/arc/data/invariant_activity.json",
+      "destination": "reports/survival-mechanics-archive/data/invariant_activity.json",
+      "sha256": "02bd55e79dd57f04f7d9548ce19928384eddab6426f41e061c3833b0183b422c"
+    },
+    {
+      "original": "docs/arc/data/kaggle_submissions_arc-agi-2.csv",
+      "destination": "reports/survival-mechanics-archive/data/kaggle_submissions_arc-agi-2.csv",
+      "sha256": "671ebdadcb093294b78b57210197f558ea544204c50480113eb33d649e8efe14"
+    },
+    {
+      "original": "docs/arc/data/leaderboard_analysis.json",
+      "destination": "reports/survival-mechanics-archive/data/leaderboard_analysis.json",
+      "sha256": "6d0807044706c63aad7ca35f522edbbba288062d7a2392ade8a7ad8f52aeb8c3"
+    },
+    {
+      "original": "docs/arc/data/official_v1_analysis.json",
+      "destination": "reports/survival-mechanics-archive/data/official_v1_analysis.json",
+      "sha256": "bdd5283899939cf9567ccfd9d5521bb9a81a060b18b945feec239f9e29af9a49"
+    },
+    {
+      "original": "docs/arc/data/official_v1_analysis.txt",
+      "destination": "reports/survival-mechanics-archive/data/official_v1_analysis.txt",
+      "sha256": "96f91573019d111b04b00ba7ad6e3ec9fb378c74218b3af422fc3b1348dbdf98"
+    },
+    {
+      "original": "docs/arc/data/official_v1_task_times.json",
+      "destination": "reports/survival-mechanics-archive/data/official_v1_task_times.json",
+      "sha256": "27adf99caafb4672ba81395e1694d109f2f1659cc5ad262b3e983e75dc165596"
+    },
+    {
+      "original": "docs/arc/data/public_leaderboard_2026-11-08.csv",
+      "destination": "reports/survival-mechanics-archive/data/public_leaderboard_2026-11-08.csv",
+      "sha256": "794b03648b97f16acda1f23c2b959944fd3201fb971461fc51b4c5f8536b7747"
+    },
+    {
+      "original": "docs/arc/data/task_2b83f449.json",
+      "destination": "reports/survival-mechanics-archive/data/task_2b83f449.json",
+      "sha256": "db4b110ab95fdfdbeaa5329990ac62fc54dc5e1ff0ddb7b9cf124eb4f27c2a3b"
+    },
+    {
+      "original": "docs/arc/data/logs/fate-ssm-final-v3.log",
+      "destination": "reports/survival-mechanics-archive/data/logs/fate-ssm-final-v3.log",
+      "sha256": "b6e8eda7611e27fa39287fb06bcef7400b6492b48ad50cef5e10f142d4a9ae2c"
+    },
+    {
+      "original": "docs/arc/data/logs/fate-ssm-final.log",
+      "destination": "reports/survival-mechanics-archive/data/logs/fate-ssm-final.log",
+      "sha256": "09b3d4acc064ffd4c958cd46712a380fb3afc558be1bc97498883be04efb8849"
+    },
+    {
+      "original": "reports/ARC_PRIZE_2026_PAPER_TRACK.md",
+      "destination": "reports/survival-mechanics-archive/ARC_PRIZE_2026_PAPER_TRACK.md",
+      "sha256": "6b1c13ebd15d4fc2d359f7fc3b3bbc4d8e1c8bccc15ad22e06654ffa2a260672"
+    },
+    {
+      "original": "reports/ARC_PRIZE_2026_PAPER_TRACK.pdf",
+      "destination": "reports/survival-mechanics-archive/ARC_PRIZE_2026_PAPER_TRACK.pdf",
+      "sha256": "5d2aea4833388331338600a7eabb73bc4d6cec1069bb5cc7411cc5b89cc958c5"
+    }
+  ],
+  "report_excerpts": "REPORT_EXTRACT.md",
+  "source_report": "https://github.com/ivybe1337/Survival-Mechanics/blob/e2732395d76d608cc9f253248c1d7aef9459dd5a/reports/ARC_PRIZE_2026_REPORT.md",
+  "license_note": "Original ARC report identifies report and submission code as CC BY 4.0; third-party data and code retain original provenance and terms. Historical measurements, not a new benchmark."
+}
